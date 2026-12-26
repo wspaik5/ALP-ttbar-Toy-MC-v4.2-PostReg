@@ -1,0 +1,62 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v4.0 module and reference data verified (MD5).
+v4.0b runner verified (MD5); fitterm_v41.py md5 cae2acfccb5cc0aaddc496c5fc1eb588.
+v4.1 runner verified (MD5 c27bb40759990883f5d2de2d53ae49c1).
+v4.1b runner verified (MD5 703a0e7d45e8271d48a32dd78b43206d).
+[PASS] v4.1b runner MD5
+[PASS] v4.1b templates MD5
+[PASS] G0 thresholds equal the published v4.1b L0 thresholds
+[PASS] G0 seeds are published v4.1b evaluation seeds
+[PASS] k grid
+[PASS] k = 1 (published toy) in the grid
+[PASS] collapse point beyond the degeneracy value
+[PASS] overlay values
+[PASS] single variant L0
+[PASS] evaluation seeds 900-999
+[PASS] calibration seeds 1000-1049
+[PASS] evaluation and calibration disjoint
+[PASS] registered seeds disjoint from all earlier seeds
+[PASS] pilot seeds counted as earlier
+[PASS] v4.1b seeds counted as earlier
+[PASS] floor 0.05 and sensitivities 0.02, 0.10
+[PASS] bootstrap 200 replicates, seed 42201
+[PASS] bootstrap seed differs from v4.1b
+[PASS] toy statistic unchanged (16000 toys, seed 7261)
+[PASS] k = 1 returns the same object (bit-for-bit identity)
+[PASS] k = 2 doubles sigma_z
+[PASS] k = 2 doubles the residual with the same draw
+[PASS] k = 2 keeps the pull distribution
+[PASS] scaling leaves mass, weight and true z untouched
+[PASS] scaling does not modify the input
+[PASS] scale_ctx k = 1 identity
+[PASS] scale_ctx keeps tau0
+[PASS] VELO geometry installed: 13 bands
+[PASS] near window does not cover the module region at sigma_z = 1 mm
+[PASS] near window covers the module region at sigma_z = 2.8 mm
+[PASS] near window covers the module region at sigma_z = 4 mm
+[PASS] seven predictions
+[PASS] core set
+[PASS] all core confirmed -> SUPPORTED
+[PASS] C1 refuted -> NOT SUPPORTED
+[PASS] C2 refuted -> PARTIAL
+[PASS] secondary refuted only -> SUPPORTED
+[PASS] core NOT EVALUABLE -> INDETERMINATE
+[PASS] gate failure -> NOT EVALUATED
+[PASS] no gates -> every prediction NOT EVALUATED
+[PASS] synthetic: all core confirmed
+[PASS] synthetic: S1, S2, D1 confirmed
+[PASS] synthetic: gain beyond the artefact at k = 4 refutes C3
+[PASS] synthetic: D lower bound = 0 refutes C1 (strict)
+[PASS] synthetic: D lower bound = 0 confirms S2 (inclusive)
+[PASS] failed bootstrap -> NOT EVALUABLE
+[PASS] bootstrap cells cover every bootstrap criterion
+[PASS] R_null recomputed in every bootstrap replicate on the same drawn seeds
+[PASS] D = R_null - R_cat per replicate
+
+49/49 passed
